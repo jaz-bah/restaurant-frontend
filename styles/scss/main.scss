@@ -1,0 +1,19 @@
+@import 'sass/root';
+@import 'sass/reset';
+
+/* navbar section start */
+@import 'sass/jb_navbar';
+/* navbar section end */
+
+/* section start */
+@import 'sass/home_banner_section';
+@import 'sass/product_grid_section';
+@import 'sass/testimonial_section';
+@import 'sass/team_section';
+@import 'sass/brands_section';
+@import 'sass/from_modal';
+/* section end */
+
+/* footer section start */
+@import 'sass/footer_section';
+/* footer section end */

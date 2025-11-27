@@ -1,0 +1,266 @@
+.footer_section {
+  background-color: #880808;
+  .top_content {
+    padding: 115px 0 90px;
+  }
+
+  .footer_title {
+    color: #fff;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 28px;
+    margin-bottom: 22px;
+  }
+
+  .newslatter_box {
+    .title {
+      color: #fff;
+      font-family: Poppins;
+      font-size: 32px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      margin-bottom: 10px;
+    }
+    .text {
+      color: #fff;
+      font-family: Poppins;
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 26px;
+      margin-bottom: 25px;
+    }
+
+    .newslatter {
+      border-radius: 6px;
+      background: #fff;
+      overflow: hidden;
+      position: relative;
+      width: 100%;
+      max-width: 240px;
+      margin-bottom: 10px;
+
+      input {
+        border: none;
+        outline: none;
+        padding: 9.5px 12px;
+        width: 100%;
+        height: 100%;
+        color: var(--Gray-3, #828282);
+        font-family: Poppins;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 22px;
+      }
+
+      button {
+        position: absolute;
+        right: 0;
+        top: 0;
+        width: 44px;
+        height: 100%;
+        background: #a52a2a;
+        border: none;
+        outline: none;
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease-in-out;
+
+        &:hover {
+          background-color: #880808;
+        }
+
+        svg {
+          width: 100%;
+          height: 100%;
+        }
+
+        &,
+        & * {
+          cursor: pointer;
+        }
+      }
+    }
+
+    .social {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+
+      li {
+        width: 24px;
+        height: 24px;
+
+        &,
+        & * {
+          cursor: pointer;
+        }
+      }
+    }
+  }
+
+  .contact_box {
+    .contact_list {
+      li {
+        margin-bottom: 15px;
+
+        a {
+          display: flex;
+          gap: 8px;
+
+          .icon_box {
+            display: flex;
+            width: 24px;
+            height: 24px;
+            justify-content: center;
+            align-items: center;
+            flex-shrink: 0;
+
+            svg {
+              width: 100%;
+              height: 100%;
+            }
+          }
+
+          p {
+            color: #fff;
+            font-family: Poppins;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 26px;
+          }
+        }
+      }
+    }
+  }
+
+  .menu_box {
+    .menu_list {
+      li {
+        margin-bottom: 15px;
+
+        a {
+          color: #fff;
+          font-family: Poppins;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 24px;
+        }
+      }
+    }
+  }
+
+  .insta_box {
+    .insta_list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+    }
+  }
+
+  .bottom_content {
+    background-color: #a52a2a;
+    padding: 22px;
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .copyright {
+      color: var(--fffffff, #fff);
+      font-family: Poppins;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 24px; /* 150% */
+    }
+
+    .policies {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+
+      li {
+        a {
+          color: var(--fffffff, #fff);
+          font-family: Poppins;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 24px;
+        }
+      }
+    }
+  }
+
+  @media only screen and (max-width: 768px) {
+    .top_content {
+      padding: 20px 0 15px;
+    }
+
+    .newslatter_box {
+      margin-bottom: 40px;
+      .title {
+        font-size: 24px;
+      }
+      .newslatter {
+        max-width: 100%;
+      }
+    }
+
+    .contact_box {
+      margin-bottom: 40px;
+
+      .contact_list {
+        li {
+          a {
+            font-size: 14px;
+          }
+        }
+      }
+    }
+
+    .menu_box {
+      .menu_list {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 40px;
+        row-gap: 16px;
+
+        li {
+          margin-bottom: 0;
+        }
+      }
+    }
+
+    .insta_box {
+      display: none;
+    }
+
+    .bottom_content {
+      padding: 15px 0;
+      .container {
+        justify-content: center;
+      }
+      .copyright {
+        font-size: 12px;
+        text-align: center;
+      }
+      .policies {
+        display: none;
+      }
+    }
+  }
+}

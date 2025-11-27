@@ -1,0 +1,57 @@
+.brands_section {
+    padding: 80px 0 120px;
+
+    .heading_box {
+        text-align: center;
+
+        .jb_subheading {
+            color: #A52A2A;
+            font-family: Poppins;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 26px;
+        }
+
+        .jb_heading {
+            font-size: 48px;
+            margin-bottom: 55px;
+        }
+    }
+
+    .brand_slider {
+        .swiper-wrapper {
+            transition-timing-function: linear;
+        }
+
+        .swiper-slide {
+            width: fit-content;
+        }
+
+        .imgbox_full {
+            height: 128px;
+            width: auto;
+
+            img {
+                height: 100%;
+                width: auto;
+                object-fit: contain;
+            }
+        }
+    }
+
+    @media only screen and (max-width: 768px) {
+        padding: 40px 0 80px;
+        .heading_box {
+            .jb_heading {
+                font-size: 30px;
+            }
+        }
+
+        .brand_slider{
+            .imgbox_full{
+                height: 65px;
+            }
+        }
+    }
+}

@@ -1,0 +1,6 @@
+
+// flex card width calc
+@function flexWidth($cardCount, $gap) {
+  @return calc(100% / $cardCount - (($gap * ($cardCount - 1)) / $cardCount));
+}
+

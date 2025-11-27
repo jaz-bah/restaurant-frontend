@@ -1,0 +1,54 @@
+*{
+    cursor: default;
+    box-sizing: border-box;
+}
+html{
+    overflow-x: hidden;
+}
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: #fff;
+    color: #000;
+    position: static;
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+}
+select,
+input,
+button:focus{
+    outline: none;
+}
+ul,
+ol{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: #000;
+
+    &, & *{
+        cursor: pointer;
+    }
+}
+a:hover{
+    text-decoration: none;
+    color: #000;
+}
+
+.rte a{
+    color: #0d6efd;
+    &, & *{
+        cursor: pointer;
+    }
+}
+
+.rte a:hover{
+    color: #0d6efd;
+    text-decoration: underline;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+}
